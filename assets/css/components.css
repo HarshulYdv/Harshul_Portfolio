@@ -1,0 +1,325 @@
+/* Shared controls, contact section and command palette */
+.btn {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  transition: transform 0.15s;
+  border-radius: 32px;
+  corner-shape: round;
+  padding: 12px 24px;
+  font-size: 17px;
+}
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  text-shadow: none;
+  box-shadow: none;
+}
+.btn:hover {
+  transform: translateY(-3px) rotate(-1deg);
+  background: var(--ink);
+  color: var(--bg);
+}
+.sub {
+  color: var(--muted);
+  margin: 0 0 36px;
+}
+.tag {
+  align-self: flex-start;
+  font-weight: 600;
+  border-radius: 999px;
+  background: none;
+  color: var(--hot);
+  padding: 0;
+  border: 0;
+  font-size: 16px;
+}
+.now {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px 48px;
+}
+.now h3 {
+  margin-bottom: 8px;
+  font-family: Anybody, sans-serif;
+  font-stretch: 85%;
+  font-size: 24px;
+}
+.now p {
+  margin: 0;
+  color: var(--muted);
+}
+.mail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin: 0 0 32px;
+}
+.mail .btn {
+  padding: 10px 20px;
+}
+.mail button {
+  all: unset;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.mail button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 0 48px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  text-align: center;
+}
+.now div {
+  position: relative;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  background: none;
+  border: none;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 28px 0;
+}
+.now div:hover {
+  box-shadow: 0 0 34px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+@supports (corner-shape: squircle) {
+  .now div {
+    border-radius: 32px;
+    corner-shape: squircle;
+  }
+  .btn,
+  .tag,
+  .mail button {
+    corner-shape: superellipse(1.5);
+  }
+}
+.btn,
+.mail button {
+  border-radius: 10px;
+  border-width: 1px;
+}
+.now div:after {
+  display: none;
+}
+.btn:hover,
+.now div:hover {
+  transform: none;
+  box-shadow: none;
+}
+.btn.primary:hover {
+  opacity: 0.84;
+}
+@media (max-width: 800px) {
+  .now {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#contact {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 800px) {
+  .now {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+.clock {
+  font:
+    500 14px/1.5 ui-monospace,
+    monospace;
+  letter-spacing: 0;
+}
+#contact,
+footer {
+  --bg: #10291f;
+  --ink: #f7f7f2;
+  --muted: #c9dbc9;
+  --surface: #10291f;
+  --accent: #d4ecc7;
+  --accent-ink: #10291f;
+  --line: #526f61;
+  background: var(--bg);
+  color: var(--ink);
+}
+#contact h2 {
+  font-size: clamp(42px, 9vw, 120px);
+  line-height: 0.96;
+  letter-spacing: -0.055em;
+}
+#contact .sub {
+  margin-top: 24px;
+}
+#addr {
+  font-size: clamp(18px, 3vw, 34px);
+  overflow-wrap: anywhere;
+  text-underline-offset: 6px;
+}
+#copy {
+  min-width: 100px;
+  text-align: center;
+}
+#copy:active {
+  scale: 0.97;
+}
+.sign {
+  width: 130px;
+  stroke: var(--accent);
+  stroke-width: 3;
+  fill: none;
+  stroke-linecap: round;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shown:not(.sign) {
+    animation: arrive 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .sign.shown path {
+    stroke-dasharray: 600;
+    animation: write 1.1s ease-out;
+  }
+  #copy[aria-live]:active {
+    transform: scale(0.97);
+  }
+}
+#copy.done {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+#contact .mail {
+  gap: 16px;
+}
+@media (max-width: 500px) {
+  .mail #copy {
+    padding: 10px;
+  }
+}
+.archive h1 {
+  font:
+    700 clamp(56px, 8vw, 104px)/1 Anybody,
+    sans-serif;
+  font-stretch: 79%;
+  margin-top: 24px;
+  font-size: clamp(58px, 10vw, 148px);
+  text-wrap: balance;
+  letter-spacing: -0.026em;
+}
+.archive {
+  padding: 48px 0 80px;
+}
+@media (max-width: 800px) {
+  .archive {
+    padding-block: 32px;
+  }
+}
+.intro {
+  max-width: 39ch;
+  font-size: clamp(22px, 2.4vw, 34px);
+  line-height: 1.3;
+  margin: 24px 0 36px;
+  text-wrap: pretty;
+}
+#addr,
+.mail a {
+  transition:
+    translate 0.18s,
+    color 0.18s;
+}
+#contact .mail a:hover {
+  background: #c9e6af;
+  color: #10291f;
+}
+#contact #addr:hover {
+  background: #10291f;
+  color: #c9e6af;
+  text-decoration-thickness: 3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .archive h1 {
+    animation: arrive 0.38s both;
+  }
+}
+@media (max-width: 700px) {
+  .archive {
+    padding-top: 24px;
+  }
+}
+dialog {
+  width: min(92vw, 540px);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: 0 24px 90px #07160d40;
+  margin: 10svh auto;
+  max-height: 80svh;
+}
+dialog::backdrop {
+  background: #02140d77;
+  backdrop-filter: blur(5px);
+}
+dialog header {
+  display: flex;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+dialog input,
+dialog button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+dialog input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px;
+  cursor: text;
+}
+dialog button {
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+}
+dialog section {
+  padding: 8px 0 0;
+  display: grid;
+  max-height: 52svh;
+  overflow: auto;
+}
+dialog button:is(:focus, :hover) {
+  background: var(--line);
+  color: var(--ink);
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: arrive 0.16s ease-out;
+  }
+}
+footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+.now .tag + h3 {
+  margin-top: 12px;
+}

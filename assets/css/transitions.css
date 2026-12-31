@@ -1,0 +1,80 @@
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.wave) [data-art="0"] canvas {
+    view-transition-name: art0;
+  }
+  :root:not(.wave) [data-art="0"] strong {
+    view-transition-name: title0;
+  }
+  ::view-transition-group(art0),
+  ::view-transition-group(title0) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) [data-art="1"] canvas {
+    view-transition-name: art1;
+  }
+  :root:not(.wave) [data-art="1"] strong {
+    view-transition-name: title1;
+  }
+  ::view-transition-group(art1),
+  ::view-transition-group(title1) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) [data-art="2"] canvas {
+    view-transition-name: art2;
+  }
+  :root:not(.wave) [data-art="2"] strong {
+    view-transition-name: title2;
+  }
+  ::view-transition-group(art2),
+  ::view-transition-group(title2) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) [data-art="3"] canvas {
+    view-transition-name: art3;
+  }
+  :root:not(.wave) [data-art="3"] strong {
+    view-transition-name: title3;
+  }
+  ::view-transition-group(art3),
+  ::view-transition-group(title3) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) [data-art="4"] canvas {
+    view-transition-name: art4;
+  }
+  :root:not(.wave) [data-art="4"] strong {
+    view-transition-name: title4;
+  }
+  ::view-transition-group(art4),
+  ::view-transition-group(title4) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) [data-art="5"] canvas {
+    view-transition-name: art5;
+  }
+  :root:not(.wave) [data-art="5"] strong {
+    view-transition-name: title5;
+  }
+  ::view-transition-group(art5),
+  ::view-transition-group(title5) {
+    animation-duration: 440ms;
+  }
+  :root:not(.wave) .case-top:has([data-art="0"]) h1 {
+    view-transition-name: title0;
+  }
+  :root:not(.wave) .case-top:has([data-art="1"]) h1 {
+    view-transition-name: title1;
+  }
+  :root:not(.wave) .case-top:has([data-art="2"]) h1 {
+    view-transition-name: title2;
+  }
+  :root:not(.wave) .case-top:has([data-art="3"]) h1 {
+    view-transition-name: title3;
+  }
+  :root:not(.wave) .case-top:has([data-art="4"]) h1 {
+    view-transition-name: title4;
+  }
+  :root:not(.wave) .case-top:has([data-art="5"]) h1 {
+    view-transition-name: title5;
+  }
+}

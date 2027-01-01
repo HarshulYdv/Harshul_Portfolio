@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Deepfake Detection — Harshul Yadav</title>
+    <meta
+      name="description"
+      content="Identifying manipulated faces and visualizing what influenced the model."
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="assets/images/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Deepfake Detection — Harshul Yadav" />
+    <meta
+      property="og:description"
+      content="Identifying manipulated faces and visualizing what influenced the model."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Deepfake Detection — Harshul Yadav" />
+    <meta
+      name="twitter:description"
+      content="Identifying manipulated faces and visualizing what influenced the model."
+    />
+    <meta property="og:image" content="https://harshulydv.github.io/assets/images/preview.png" />
+    <meta name="twitter:image" content="https://harshulydv.github.io/assets/images/preview.png" />
+    <meta property="og:image:alt" content="Harshul Yadav, AI/ML Engineer, New Delhi" />
+    <script src="assets/js/appearance.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/navigation.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/transitions.css" />
+    <link rel="stylesheet" href="assets/css/projects.css" />
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/theme.js"></script>
+    <script defer src="assets/js/commands.js"></script>
+    <script defer src="assets/js/artwork.js"></script>
+    <script defer src="assets/js/case-studies.js"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="Harshul Yadav home">HY</a>
+        <nav aria-label="Main">
+          <div class="tabs">
+            <a href="index.html">Home</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="playground.html">Playground</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <a
+            class="nav-cta"
+            download="Harshul_Yadav_AI_ML_Resume.pdf"
+            href="assets/documents/harshul-yadav-resume.pdf"
+          >
+            Résumé ↓
+          </a>
+          <button
+            id="theme"
+            type="button"
+            role="switch"
+            aria-label="Dark mode"
+            aria-checked="false"
+          >
+            <span aria-hidden="true">
+              <i>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <circle cx="12" cy="12" r="4" />
+                  <path
+                    d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z" />
+                </svg>
+              </i>
+            </span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="archive study">
+        <div class="wrap case-top">
+          <div>
+            <a href="projects.html">← All projects</a>
+            <h1>Deepfake Detection</h1>
+            <p class="intro">
+              Identifying manipulated faces and visualizing what influenced the model.
+            </p>
+          </div>
+          <div data-art="2"><canvas width="420" height="280" aria-hidden="true"></canvas></div>
+        </div>
+        <div class="wrap study">
+          <article class="card">
+            <div class="notes">
+              <span class="tag">2025</span>
+              <p>
+                A ResNeXt-50 model trained on 60,000+ images with about 95% validation accuracy. A
+                Flask web app (HTML, CSS, JavaScript, OpenCV) returns a confidence score in under
+                two seconds, and Grad-CAM heatmaps show which facial regions drove the decision.
+              </p>
+              <h4>Reading the heatmap</h4>
+              <p>
+                Grad-CAM highlights regions that influenced a classification. A highlighted area
+                alone cannot establish that an image was altered.
+              </p>
+            </div>
+            <div class="lab">
+              <div class="cam" id="cam">
+                <svg viewBox="0 0 200 152" aria-hidden="true">
+                  <defs>
+                    <clipPath id="hd"><ellipse cx="100" cy="76" rx="52" ry="66" /></clipPath>
+                    <radialGradient id="hh">
+                      <stop offset="0" stop-color="#ff2d55" stop-opacity=".95" />
+                      <stop offset=".5" stop-color="#ffb02e" stop-opacity=".55" />
+                      <stop offset="1" stop-color="#ffb02e" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="hc">
+                      <stop offset="0" stop-color="#2ee6a6" stop-opacity=".5" />
+                      <stop offset="1" stop-color="#2ee6a6" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+                  <ellipse class="face" cx="100" cy="76" rx="52" ry="66" />
+                  <ellipse class="eye" cx="80" cy="64" rx="6" ry="4" />
+                  <ellipse class="eye" cx="120" cy="64" rx="6" ry="4" />
+                  <path
+                    class="ft"
+                    d="M72 50q8-6 16 0M112 50q8-6 16 0M100 70v22q-6 4-10 0M82 112q18 12 36 0"
+                  />
+                  <g class="heat" clip-path="url(#hd)">
+                    <circle cx="100" cy="36" r="32" fill="url(#hc)" />
+                    <circle cx="100" cy="86" r="32" fill="url(#hc)" />
+                    <circle cx="80" cy="64" r="26" fill="url(#hh)" />
+                    <circle cx="120" cy="64" r="26" fill="url(#hh)" />
+                    <circle cx="100" cy="110" r="24" fill="url(#hh)" />
+                  </g>
+                </svg>
+                <label>
+                  Grad-CAM overlay
+                  <input type="range" id="heat" value="55" />
+                  <small>Illustration only</small>
+                </label>
+              </div>
+              <div class="stack">
+                <span>ResNeXt-50</span>
+                <span>OpenCV</span>
+                <span>Grad-CAM</span>
+                <span>Flask</span>
+              </div>
+            </div>
+          </article>
+          <a class="next" href="crops.html">Next project &nbsp; → &nbsp; Crop Disease Detection</a>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <h2>
+            Let’s work
+            <br />
+            together.
+          </h2>
+          <p class="sub">
+            New Delhi, India ·
+            <time class="clock"></time>
+          </p>
+          <div class="mail">
+            <a id="addr" href="mailto:harshulydav@gmail.com">harshulydav@gmail.com</a>
+            <button id="copy" aria-live="polite" type="button">Copy email</button>
+            <a
+              class="btn"
+              href="https://github.com/HarshulYdv"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/harshul-yadav-aa03992a3/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="#top" aria-label="Back to top">
+        <svg class="sign" viewBox="0 0 170 82">
+          <path
+            d="M7 61Q55 -25 37 22L20 73M5 54L79 32M86 6Q33 88 67 63L99 26Q80 79 145 9Q63 123 81 51L160 41"
+          />
+        </svg>
+      </a>
+      <div class="wrap">
+        <span>© 2026 Harshul Yadav</span>
+        <span>
+          <a href="https://github.com/HarshulYdv" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          ·
+          <a
+            href="https://www.linkedin.com/in/harshul-yadav-aa03992a3/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          ·
+          <a href="#top">Back to top ↑</a>
+        </span>
+      </div>
+    </footer>
+    <dialog id="palette" aria-label="Portfolio commands">
+      <header>
+        <input
+          autofocus
+          type="search"
+          aria-label="Search portfolio"
+          placeholder="Search projects and actions"
+        />
+        <button aria-label="Close commands">Esc</button>
+      </header>
+      <section></section>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Crop Disease Detection — Harshul Yadav</title>
+    <meta
+      name="description"
+      content="Comparing models that recognize crop diseases from leaf images."
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="assets/images/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Crop Disease Detection — Harshul Yadav" />
+    <meta
+      property="og:description"
+      content="Comparing models that recognize crop diseases from leaf images."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Crop Disease Detection — Harshul Yadav" />
+    <meta
+      name="twitter:description"
+      content="Comparing models that recognize crop diseases from leaf images."
+    />
+    <meta property="og:image" content="https://harshulydv.github.io/assets/images/preview.png" />
+    <meta name="twitter:image" content="https://harshulydv.github.io/assets/images/preview.png" />
+    <meta property="og:image:alt" content="Harshul Yadav, AI/ML Engineer, New Delhi" />
+    <script src="assets/js/appearance.js"></script>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/navigation.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/transitions.css" />
+    <link rel="stylesheet" href="assets/css/projects.css" />
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/navigation.js"></script>
+    <script defer src="assets/js/theme.js"></script>
+    <script defer src="assets/js/commands.js"></script>
+    <script defer src="assets/js/artwork.js"></script>
+    <script defer src="assets/js/case-studies.js"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="Harshul Yadav home">HY</a>
+        <nav aria-label="Main">
+          <div class="tabs">
+            <a href="index.html">Home</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="playground.html">Playground</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <a
+            class="nav-cta"
+            download="Harshul_Yadav_AI_ML_Resume.pdf"
+            href="assets/documents/harshul-yadav-resume.pdf"
+          >
+            Résumé ↓
+          </a>
+          <button
+            id="theme"
+            type="button"
+            role="switch"
+            aria-label="Dark mode"
+            aria-checked="false"
+          >
+            <span aria-hidden="true">
+              <i>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                >
+                  <circle cx="12" cy="12" r="4" />
+                  <path
+                    d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z" />
+                </svg>
+              </i>
+            </span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="archive study">
+        <div class="wrap case-top">
+          <div>
+            <a href="projects.html">← All projects</a>
+            <h1>Crop Disease Detection</h1>
+            <p class="intro">Comparing models that recognize crop diseases from leaf images.</p>
+          </div>
+          <div data-art="3"><canvas width="420" height="280" aria-hidden="true"></canvas></div>
+        </div>
+        <div class="wrap study">
+          <article class="card">
+            <div class="notes">
+              <span class="tag">Research</span>
+              <p>
+                A study of CNN, ResNet and EfficientNet approaches for classifying diseases across
+                multiple crop species from leaf images, using normalization, augmentation, transfer
+                learning and learning-rate scheduling.
+              </p>
+              <h4>What to compare</h4>
+              <p>
+                The key question is how well each architecture handles differences between species.
+                A useful evaluation would break down errors by crop and disease.
+              </p>
+            </div>
+            <div class="lab">
+              <div class="trial leaf">
+                <svg viewBox="0 0 160 100" aria-hidden="true">
+                  <path fill="#77a353" d="M18 88Q8 3 142 9Q113 107 18 88" />
+                  <path
+                    fill="none"
+                    stroke="#d8efaa"
+                    stroke-width="2"
+                    d="M6 96L139 11M40 74L49 33M40 74L91 69M77 51L88 22M77 51L111 47"
+                  />
+                  <g fill="#8b482b" stroke="#efc763" stroke-width="3">
+                    <circle cx="59" cy="46" r="8" />
+                    <circle cx="72" cy="76" r="5" />
+                    <circle cx="100" cy="37" r="6" />
+                  </g>
+                </svg>
+                <label>
+                  Illustrative leaf sample
+                  <select id="leaf">
+                    <option>Visible spots</option>
+                    <option>No visible spots</option>
+                  </select>
+                </label>
+                <output id="plant">Example class · leaf spot</output>
+              </div>
+              <div class="stack">
+                <span>CNNs</span>
+                <span>ResNet</span>
+                <span>EfficientNet</span>
+                <span>Transfer learning</span>
+              </div>
+            </div>
+          </article>
+          <a class="next" href="agentguard.html">Next project &nbsp; → &nbsp; AgentGuard</a>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <h2>
+            Let’s work
+            <br />
+            together.
+          </h2>
+          <p class="sub">
+            New Delhi, India ·
+            <time class="clock"></time>
+          </p>
+          <div class="mail">
+            <a id="addr" href="mailto:harshulydav@gmail.com">harshulydav@gmail.com</a>
+            <button id="copy" aria-live="polite" type="button">Copy email</button>
+            <a
+              class="btn"
+              href="https://github.com/HarshulYdv"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              class="btn"
+              href="https://www.linkedin.com/in/harshul-yadav-aa03992a3/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="#top" aria-label="Back to top">
+        <svg class="sign" viewBox="0 0 170 82">
+          <path
+            d="M7 61Q55 -25 37 22L20 73M5 54L79 32M86 6Q33 88 67 63L99 26Q80 79 145 9Q63 123 81 51L160 41"
+          />
+        </svg>
+      </a>
+      <div class="wrap">
+        <span>© 2026 Harshul Yadav</span>
+        <span>
+          <a href="https://github.com/HarshulYdv" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          ·
+          <a
+            href="https://www.linkedin.com/in/harshul-yadav-aa03992a3/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          ·
+          <a href="#top">Back to top ↑</a>
+        </span>
+      </div>
+    </footer>
+    <dialog id="palette" aria-label="Portfolio commands">
+      <header>
+        <input
+          autofocus
+          type="search"
+          aria-label="Search portfolio"
+          placeholder="Search projects and actions"
+        />
+        <button aria-label="Close commands">Esc</button>
+      </header>
+      <section></section>
+    </dialog>
+  </body>
+</html>
